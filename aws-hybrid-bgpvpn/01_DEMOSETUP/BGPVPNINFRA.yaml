@@ -6,8 +6,8 @@ Parameters:
     Default: '/aws/service/ami-amazon-linux-latest/amzn2-ami-hvm-x86_64-gp2'
   RouterAmiId:
     Description: AMI for the Router Instances (don't change)
-    Type: 'String'
-    Default: 'ami-0ac80df6eff0e70b5'
+    Type: 'AWS::SSM::Parameter::Value<AWS::EC2::Image::Id>'
+    Default: '/aws/service/canonical/ubuntu/server/22.04/stable/current/amd64/hvm/ebs-gp3/ami-id'
   Branch:
     Description: which branch to pull assets from, usually master/main (don't change this)
     Type: 'String'
